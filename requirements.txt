@@ -1,0 +1,6 @@
+scapy
+xgboost
+pandas
+numpy
+scikit-learn
+joblib

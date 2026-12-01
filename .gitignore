@@ -1,8 +1,23 @@
-*.pkl
-*.json
+# Jeu de données (à télécharger séparément)
 KDDTrain+.txt
 KDDTest+.txt
+*.csv
+
+# Fichiers générés par train.py
+*.pkl
+xgb_gpu_kdd.json
+
+# Captures réseau et journaux
+*.pcap
+*.log
+eve.json
+
+# Environnement Python
+venv/
+.venv/
 __pycache__/
 *.pyc
+
+# Secrets
 .env
-*.log
+*.key
